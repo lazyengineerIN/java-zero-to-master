@@ -24,7 +24,9 @@ Use the file's own name if it isn't `Main.java`. Each folder's `expected.txt` sh
 | Learn Java Exceptions and ArrayList in 8 Minutes | [RajuPayments.java](long-videos/03-raju-payment-rescue/RajuPayments.java) | Topics #55 to #60. [Watch](https://youtu.be/Z4YR6RsSS1g) |
 | Learn Java Collections in 10 Minutes: HashMap, List and Set | [RajuFestival.java](long-videos/04-raju-festival-rush/RajuFestival.java) | Topics #61 to #70. [Watch](https://youtu.be/5XqG5tDUAgs) |
 | Learn Java Lambdas and Streams in 10 Minutes (Modern Java) | [RajuMorning.java](long-videos/05-raju-morning-after/RajuMorning.java) | Topics #71 to #78. [Watch](https://youtu.be/auaFsXVPN94) |
-| How Java Memory Works in 10 Minutes: Heap, Stack and GC | [RajuNight.java](long-videos/06-raju-night-shift/RajuNight.java) | Topics #79 to #86. Run: `javac -g RajuNight.java` then `java -XX:+UseG1GC -Xmx64m RajuNight`. Video coming soon |
+| How Java Memory Works in 10 Minutes: Heap, Stack and GC | [RajuNight.java](long-videos/06-raju-night-shift/RajuNight.java) | Topics #79 to #86. Run: `javac -g RajuNight.java` then `java -XX:+UseG1GC -Xmx64m RajuNight`. [Watch](https://youtu.be/EVKlxj-L9JY) |
+| Learn Java Multithreading in 10 Minutes: Threads and Locks | [TicketRush.java](long-videos/07-raju-last-seat/TicketRush.java) | Topics #87 to #96. JDK 25. Run: `javac --release 25 --enable-preview TicketRush.java` then `java --enable-preview TicketRush`. Video coming soon |
+| Java JDBC Tutorial: Files, Maven and JUnit in 10 Minutes | [TicketShop.java](long-videos/08-raju-keeps-bookings/TicketShop.java) | Topics #97 to #100. JDK 25. Run: `java -cp h2-2.3.232.jar TicketShop.java`; tests: `bash run.sh`. Video coming soon |
 
 ## Shorts
 

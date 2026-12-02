@@ -1,0 +1,33 @@
+== 1 threads
+Asha ticket sent
+on main
+on mailer
+== 2 race
+Lost sales: true
+Seats left: -1
+== 3 synchronized
+Winners: 1, seats left: 0
+Atomic count: 200000
+== 4 volatile
+Plain flag, still running: true
+Volatile flag, still running: false
+== 5 deadlock
+Deadlocked threads: 2
+== 6 executor
+Tasks: 1000, threads used: 4
+No error yet...
+get() threw: / by zero
+== 7 completable future
+Total: 950
+Under 900 ms: true
+Discount: 0
+== 8 concurrent map
+get + put lost sales: true
+merge: 200000
+== 9 virtual threads
+Served: 10000, under 3 s: true
+== 10 structured concurrency (preview)
+Failed: card declined
+Seat task: UNAVAILABLE
+== homework
+true

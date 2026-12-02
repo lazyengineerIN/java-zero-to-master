@@ -1,0 +1,53 @@
+### with the H2 jar
+== write
+true
+== overwrite
+[Ravi,2]
+== append
+[Ravi,2, Kiran,3]
+== split
+Seats booked: 5
+== missing
+No file: refunds.txt
+== create
+== insert
+Rows added: 1
+== select
+Asha 1
+Ravi 2
+== injection
+Glued string found: 2
+== prepared
+Prepared found: 0
+== rollback
+Held, free: 0
+Payment failed: card declined
+After rollback, free: 1
+== commit
+After commit, free: 0
+### without the H2 jar
+== write
+== overwrite
+== append
+== split
+== missing
+Exception in thread "main" java.sql.SQLException: No suitable driver found for jdbc:h2:mem:night
+### tests: buggy
+│     ├─ twoSeatsCost1850() ✘ expected: <1850> but was: <1900>
+│     ├─ oneSeatCosts950() ✔
+│     └─ zeroSeatsIsAnError() ✘ Expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown.
+  JUnit Jupiter:BillTest:twoSeatsCost1850()
+    MethodSource [className = 'BillTest', methodName = 'twoSeatsCost1850', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <1850> but was: <1900>
+       BillTest.twoSeatsCost1850(BillTest.java:13)
+  JUnit Jupiter:BillTest:zeroSeatsIsAnError()
+    MethodSource [className = 'BillTest', methodName = 'zeroSeatsIsAnError', methodParameterTypes = '']
+       BillTest.zeroSeatsIsAnError(BillTest.java:18)
+[         1 tests successful      ]
+[         2 tests failed          ]
+### tests: fixed
+│     ├─ twoSeatsCost1850() ✔
+│     ├─ oneSeatCosts950() ✔
+│     └─ zeroSeatsIsAnError() ✔
+[         3 tests successful      ]
+[         0 tests failed          ]
