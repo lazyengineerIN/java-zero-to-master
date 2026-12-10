@@ -28,6 +28,7 @@ Use the file's own name if it isn't `Main.java`. Each folder's `expected.txt` sh
 | Learn Java Multithreading in 10 Minutes: Threads and Locks | [TicketRush.java](long-videos/07-raju-last-seat/TicketRush.java) | Topics #87 to #96. JDK 25. Run: `javac --release 25 --enable-preview TicketRush.java` then `java --enable-preview TicketRush`. Video coming soon |
 | Java JDBC Tutorial: Files, Maven and JUnit in 10 Minutes | [TicketShop.java](long-videos/08-raju-keeps-bookings/TicketShop.java) | Topics #97 to #100. JDK 25. Run: `java -cp h2-2.3.232.jar TicketShop.java`; tests: `bash run.sh`. Video coming soon |
 | Java Output Puzzles: 14 Tricky Questions Explained | [09-java-output-puzzles](long-videos/09-java-output-puzzles) | 14 puzzles from Shorts #101 to #122. JDK 25. Run: `java Puzzle1.java`. Video coming soon |
+| Java Design Patterns, SOLID and Recursion for Beginners | [10-java-patterns-recursion](long-videos/10-java-patterns-recursion) | Topics from Shorts #104 to #117. JDK 25. Run: `java Singleton.java`. Video coming soon |
 
 ## Shorts
 
